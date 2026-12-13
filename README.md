@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hey, I'm Aryan Vasava! 👋
 
-<!--
-**aryanvasava/aryanvasava** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Electrical Engineering Graduate | Aspiring Engineer | Tech Enthusiast
 
-Here are some ideas to get you started:
+⚡ Interested in Electrical Engineering, Power Electronics, EVs and Industrial Automation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Exploring MATLAB, Python, C/C++ and embedded systems.
+
+🔧 Worked on PLC-based automation and Arduino projects.
+
+🌱 Currently exploring power electronics, renewable energy and wide-bandgap semiconductors.
+
+📍 Gujarat, India
+
+---
+
+### 🛠️ Technologies & Tools
+
+- MATLAB
+- Python
+- C / C++
+- Arduino
+- AutoCAD Electrical
+- PLC & Industrial Automation
+
+---
+
+### 📌 Featured Interests
+
+- Electric Vehicles
+- Power Electronics
+- Renewable Energy
+- Industrial Automation
+- Embedded Systems
+
+---
+
+*Always learning. Always building.* ⚡
